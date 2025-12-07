@@ -9,3 +9,9 @@ function getComputerChoice() {
   }
 }
 console.log(getComputerChoice());
+
+function getHumanChoice() {
+  let humanChoice = prompt();
+  return humanChoice;
+}
+console.log(getHumanChoice());
