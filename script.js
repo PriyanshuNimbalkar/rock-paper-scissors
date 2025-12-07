@@ -1,8 +1,8 @@
 function getComputerChoice() {
-  let math = Math.floor(Math.random() * 10 + 1);
-  if (math < 5) {
+  let computerChoice = Math.floor(Math.random() * 10 + 1);
+  if (computerChoice < 5) {
     return "Rock";
-  } else if (math < 8) {
+  } else if (computerChoice < 8) {
     return "Paper";
   } else {
     return "Scissors";
