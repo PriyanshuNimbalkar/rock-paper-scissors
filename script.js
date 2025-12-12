@@ -40,3 +40,8 @@ function playRound(humanChoice, computerChoice) {
     return `You win! Scissors beats Paper.`;
   }
 }
+
+const computerSelection = getComputerChoice();
+const humanSelection = getHumanChoice();
+
+playRound(humanSelection, computerSelection);
