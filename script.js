@@ -14,34 +14,36 @@ function getHumanChoice() {
   return humanChoice;
 }
 
-let humanScore = 0;
-let computerScore = 0;
+function playGame() {
+  let humanScore = 0;
+  let computerScore = 0;
 
-function playRound(humanChoice, computerChoice) {
-  humanChoice =
-    humanChoice.charAt(0).toUpperCase() + humanChoice.slice(1).toLowerCase();
-  if (humanChoice === "Rock" && computerChoice === "Rock") {
-    return `Draw! Rock can't beat Rock.`;
-  } else if (humanChoice === "Paper" && computerChoice === "Paper") {
-    return `Draw! Paper can't beat Paper.`;
-  } else if (humanChoice === "Scissors" && computerChoice === "Scissors") {
-    return `Draw! Scissors can't beat Scissors.`;
-  } else if (humanChoice === "Rock" && computerChoice === "Paper") {
-    return `You lose! Paper beats Rock.`;
-  } else if (humanChoice === "Paper" && computerChoice === "Rock") {
-    return `You win! Paper beats Rock.`;
-  } else if (humanChoice === "Rock" && computerChoice === "Scissors") {
-    return `You win! Rock beats Scissors.`;
-  } else if (humanChoice === "Scissors" && computerChoice === "Rock") {
-    return `You lose! Rock beats Scissors.`;
-  } else if (humanChoice === "Paper" && computerChoice === "Scissors") {
-    return `You lose! Scissors beats Paper.`;
-  } else if (humanChoice === "Scissors" && computerChoice === "Paper") {
-    return `You win! Scissors beats Paper.`;
+  function playRound(humanChoice, computerChoice) {
+    humanChoice =
+      humanChoice.charAt(0).toUpperCase() + humanChoice.slice(1).toLowerCase();
+    if (humanChoice === "Rock" && computerChoice === "Rock") {
+      return `Draw! Rock can't beat Rock.`;
+    } else if (humanChoice === "Paper" && computerChoice === "Paper") {
+      return `Draw! Paper can't beat Paper.`;
+    } else if (humanChoice === "Scissors" && computerChoice === "Scissors") {
+      return `Draw! Scissors can't beat Scissors.`;
+    } else if (humanChoice === "Rock" && computerChoice === "Paper") {
+      return `You lose! Paper beats Rock.`;
+    } else if (humanChoice === "Paper" && computerChoice === "Rock") {
+      return `You win! Paper beats Rock.`;
+    } else if (humanChoice === "Rock" && computerChoice === "Scissors") {
+      return `You win! Rock beats Scissors.`;
+    } else if (humanChoice === "Scissors" && computerChoice === "Rock") {
+      return `You lose! Rock beats Scissors.`;
+    } else if (humanChoice === "Paper" && computerChoice === "Scissors") {
+      return `You lose! Scissors beats Paper.`;
+    } else if (humanChoice === "Scissors" && computerChoice === "Paper") {
+      return `You win! Scissors beats Paper.`;
+    }
   }
+
+  const computerSelection = getComputerChoice();
+  const humanSelection = getHumanChoice();
+
+  playRound(humanSelection, computerSelection);
 }
-
-const computerSelection = getComputerChoice();
-const humanSelection = getHumanChoice();
-
-playRound(humanSelection, computerSelection);
