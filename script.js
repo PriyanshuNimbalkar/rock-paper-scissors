@@ -1,5 +1,5 @@
 function getComputerChoice() {
-  let computerChoice = Math.floor(Math.random() * 10 + 1);
+  const computerChoice = Math.floor(Math.random() * 10 + 1);
   if (computerChoice < 5) {
     return "Rock";
   } else if (computerChoice < 8) {
@@ -10,7 +10,7 @@ function getComputerChoice() {
 }
 
 function getHumanChoice() {
-  let humanChoice = prompt();
+  const humanChoice = prompt();
   return humanChoice;
 }
 
