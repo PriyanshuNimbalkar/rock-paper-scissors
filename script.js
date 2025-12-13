@@ -22,23 +22,32 @@ function playGame() {
     humanChoice =
       humanChoice.charAt(0).toUpperCase() + humanChoice.slice(1).toLowerCase();
     if (humanChoice === "Rock" && computerChoice === "Rock") {
-      return `Draw! Rock can't beat Rock.`;
+      console.log(`Draw! Rock can't beat Rock.`);
+      return "draw";
     } else if (humanChoice === "Paper" && computerChoice === "Paper") {
-      return `Draw! Paper can't beat Paper.`;
+      console.log(`Draw! Paper can't beat Paper.`);
+      return "draw";
     } else if (humanChoice === "Scissors" && computerChoice === "Scissors") {
-      return `Draw! Scissors can't beat Scissors.`;
+      console.log(`Draw! Scissors can't beat Scissors.`);
+      return "draw";
     } else if (humanChoice === "Rock" && computerChoice === "Paper") {
-      return `You lose! Paper beats Rock.`;
+      console.log(`You lose! Paper beats Rock.`);
+      return "computer";
     } else if (humanChoice === "Paper" && computerChoice === "Rock") {
-      return `You win! Paper beats Rock.`;
+      console.log(`You win! Paper beats Rock.`);
+      return "human";
     } else if (humanChoice === "Rock" && computerChoice === "Scissors") {
-      return `You win! Rock beats Scissors.`;
+      console.log(`You win! Rock beats Scissors.`);
+      return "human";
     } else if (humanChoice === "Scissors" && computerChoice === "Rock") {
-      return `You lose! Rock beats Scissors.`;
+      console.log(`You lose! Rock beats Scissors.`);
+      return "computer";
     } else if (humanChoice === "Paper" && computerChoice === "Scissors") {
-      return `You lose! Scissors beats Paper.`;
+      console.log(`You lose! Scissors beats Paper.`);
+      return "computer";
     } else if (humanChoice === "Scissors" && computerChoice === "Paper") {
-      return `You win! Scissors beats Paper.`;
+      console.log(`You win! Scissors beats Paper.`);
+      return "human";
     }
   }
 
