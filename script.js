@@ -48,7 +48,7 @@ function playGame() {
     }
   }
 
-  while (humanScore < 5 || computerScore < 5) {
+  while (humanScore < 5 && computerScore < 5) {
     const computerSelection = getComputerChoice();
     const humanSelection = getHumanChoice();
 
