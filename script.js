@@ -28,22 +28,16 @@ function playGame() {
     } else if (humanChoice === "Scissors" && computerChoice === "Scissors") {
       return `Draw! Scissors can't beat Scissors.`;
     } else if (humanChoice === "Rock" && computerChoice === "Paper") {
-      computerScore++;
       return `You lose! Paper beats Rock.`;
     } else if (humanChoice === "Paper" && computerChoice === "Rock") {
-      humanScore++;
       return `You win! Paper beats Rock.`;
     } else if (humanChoice === "Rock" && computerChoice === "Scissors") {
-      humanScore++;
       return `You win! Rock beats Scissors.`;
     } else if (humanChoice === "Scissors" && computerChoice === "Rock") {
-      computerScore++;
       return `You lose! Rock beats Scissors.`;
     } else if (humanChoice === "Paper" && computerChoice === "Scissors") {
-      computerScore++;
       return `You lose! Scissors beats Paper.`;
     } else if (humanChoice === "Scissors" && computerChoice === "Paper") {
-      humanScore++;
       return `You win! Scissors beats Paper.`;
     }
   }
