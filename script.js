@@ -48,8 +48,10 @@ function playGame() {
     }
   }
 
-  const computerSelection = getComputerChoice();
-  const humanSelection = getHumanChoice();
+  while (humanScore < 5 || computerScore < 5) {
+    const computerSelection = getComputerChoice();
+    const humanSelection = getHumanChoice();
 
-  playRound(humanSelection, computerSelection);
+    playRound(humanSelection, computerSelection);
+  }
 }
