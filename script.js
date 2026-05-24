@@ -51,23 +51,11 @@ function playGame() {
     }
   }
 
-  while (humanScore < 5 && computerScore < 5) {
+  while (true) {
     const computerSelection = getComputerChoice();
     const humanSelection = getHumanChoice();
 
     let roundWinner = playRound(humanSelection, computerSelection);
-
-    if (roundWinner === "human") {
-      humanScore++;
-    } else if (roundWinner === "computer") {
-      computerScore++;
-    }
-  }
-
-  if (humanScore === 5) {
-    console.log("You win the game!");
-  } else {
-    console.log("Computer win the game!");
   }
 }
 
